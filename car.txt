@@ -1,0 +1,6 @@
+name : BEG
+
+brand : Mahindra
+
+fuel type : EV
+
